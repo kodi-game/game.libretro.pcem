@@ -24,6 +24,7 @@
 			<icon>resources/icon.png</icon>
 			<fanart>resources/fanart.jpg</fanart>
 		</assets>
+		<summary lang="ca_ES">PC (PCem)</summary>
 		<summary lang="cs_CZ">PC (PCem)</summary>
 		<summary lang="da_DK">PC (PCem)</summary>
 		<summary lang="en_GB">PC (PCem)</summary>
@@ -33,6 +34,7 @@
 		<summary lang="ru_RU">ПК (PCem)</summary>
 		<summary lang="sv_SE">PC (PCem)</summary>
 		<summary lang="zh_CN">PC (PCem)</summary>
+		<description lang="ca_ES">PCem (abreviatura de PC Emulator) és un hipervisor i emulador d&apos;IBM PC especialitzat a executar sistemes operatius i programari antics.[CR][CR]Originalment es va desenvolupar com a emulador d&apos;IBM PC XT, però més endavant també emula altres ordinadors compatibles amb IBM PC.</description>
 		<description lang="cs_CZ">PCem (zkratka pro PC Emulator) je hypervizor a emulátor IBM PC zaměřený na spouštění starých operačních systémů a softwaru.[CR][CR]Původně byl vyvíjen jako emulátor IBM PC XT, později ale začal emulovat i další počítače kompatibilní s IBM PC.</description>
 		<description lang="da_DK">PCem (forkortelse for PC Emulator) er en hypervisor og IBM PC-emulator, der er specialiseret i at køre gamle operativsystemer og software.[CR][CR]Oprindeligt udviklet som en IBM PC XT-emulator, emulerer den senere også andre IBM PC-kompatible computere.</description>
 		<description lang="de_DE">PCem (kurz für PC Emulator) ist ein Hypervisor und IBM-PC-Emulator, der auf die Ausführung alter Betriebssysteme und Software spezialisiert ist.[CR][CR]Ursprünglich als Emulator für IBM PC XT, emuliert er später auch andere IBM-PC-kompatible Computer.</description>
