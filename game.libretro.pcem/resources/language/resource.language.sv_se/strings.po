@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.pcem\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-11-02 20:50+0000\n"
+"PO-Revision-Date: 2026-12-26 10:42+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-pcem/sv_se/>\n"
 "Language: sv_se\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.10.1\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "PC (PCem)"
@@ -23,7 +23,7 @@ msgstr "PC (PCem)"
 
 msgctxt "Addon Description"
 msgid "PCem (short for PC Emulator) is a hypervisor and IBM PC emulator that specializes in running old operating systems and software.[CR][CR]Originally developed as an IBM PC XT emulator, it later emulates other IBM PC compatible computers as well."
-msgstr "PCem (förkortning för PC Emulator) är en hypervisor och IBM PC-emulator som är specialiserad på att köra gamla operativsystem och programvaror.[CR][CR]Den utvecklades ursprungligen som en IBM PC XT-emulator, men emulerar senare även andra IBM PC-kompatibla datorer."
+msgstr "PCem (förkortning av PC Emulator) är en hypervisor och IBM PC-emulator som är specialiserad på att köra äldre operativsystem och program.[CR][CR]Programmet utvecklades ursprungligen som en IBM PC XT-emulator men emulerar numera även andra IBM PC-kompatibla datorer."
 
 msgctxt "#30001"
 msgid "CPU Core"
@@ -43,7 +43,7 @@ msgstr "Ljudkort (omstart)"
 
 msgctxt "#30005"
 msgid "Video timing speed"
-msgstr "Videotiminghastighet"
+msgstr "Videotimingens hastighet"
 
 msgctxt "#30006"
 msgid "Enable overscan"
@@ -63,7 +63,7 @@ msgstr "Gravis UltraSound-ljudkort (omstart)"
 
 msgctxt "#30010"
 msgid "SSI 2001 add-on audiocard (restart)"
-msgstr "SSI 2001-tilläggsljudkort (kräver omstart)"
+msgstr "SSI 2001-ljudkort (kräver omstart)"
 
 msgctxt "#30011"
 msgid "GameBlaster audiocard (restart)"
@@ -71,7 +71,7 @@ msgstr "GameBlaster-ljudkort (omstart)"
 
 msgctxt "#30012"
 msgid "3Dfx Voodoo add-on card (restart)"
-msgstr "3Dfx Voodoo tilläggskort (omstart)"
+msgstr "3Dfx Voodoo-tilläggskort (kräver omstart)"
 
 msgctxt "#30013"
 msgid "IBM PC"
@@ -87,15 +87,15 @@ msgstr "IBM PCjr"
 
 msgctxt "#30016"
 msgid "Generic XT clone"
-msgstr "Generic XT clone"
+msgstr "Generisk XT-klon"
 
 msgctxt "#30017"
 msgid "AMI XT clone"
-msgstr "AMI XT clone"
+msgstr "AMI XT-klon"
 
 msgctxt "#30018"
 msgid "DTK XT clone"
-msgstr "DTK XT clone"
+msgstr "DTK XT-klon"
 
 msgctxt "#30019"
 msgid "VTech Laser Turbo XT"
@@ -107,11 +107,11 @@ msgstr "VTech Laser XT3"
 
 msgctxt "#30021"
 msgid "Phoenix XT clone"
-msgstr "Phoenix XT clone"
+msgstr "Phoenix XT-klon"
 
 msgctxt "#30022"
 msgid "Juko XT clone"
-msgstr "Juko XT clone"
+msgstr "Juko XT-klon"
 
 msgctxt "#30023"
 msgid "Tandy 1000"
@@ -163,7 +163,7 @@ msgstr "Commodore PC 30 III"
 
 msgctxt "#30035"
 msgid "AMI 286 clone"
-msgstr "AMI 286 clone"
+msgstr "AMI 286-klon"
 
 msgctxt "#30036"
 msgid "DELL System 200"
@@ -171,7 +171,7 @@ msgstr "DELL System 200"
 
 msgctxt "#30037"
 msgid "IBM PS/1 model 2011"
-msgstr "IBM PS/1 model 2011"
+msgstr "IBM PS/1 modell 2011"
 
 msgctxt "#30038"
 msgid "Compaq Deskpro 386"
@@ -183,11 +183,11 @@ msgstr "Acer 386SX25/N"
 
 msgctxt "#30040"
 msgid "DTK 386SX clone"
-msgstr "DTK 386SX clone"
+msgstr "DTK 386SX-klon"
 
 msgctxt "#30041"
 msgid "Phoenix 386 clone"
-msgstr "Phoenix 386 clone"
+msgstr "Phoenix 386-klon"
 
 msgctxt "#30042"
 msgid "Amstrad MegaPC"
@@ -195,11 +195,11 @@ msgstr "Amstrad MegaPC"
 
 msgctxt "#30043"
 msgid "AMI 386 clone"
-msgstr "AMI 386 clone"
+msgstr "AMI 386-klon"
 
 msgctxt "#30044"
 msgid "AMI 486 clone"
-msgstr "AMI 486 clone"
+msgstr "AMI 486-klon"
 
 msgctxt "#30045"
 msgid "AMI WinBIOS 486"
@@ -263,7 +263,7 @@ msgstr "CGA"
 
 msgctxt "#30060"
 msgid "New CGA"
-msgstr "New CGA"
+msgstr "Ny CGA"
 
 msgctxt "#30061"
 msgid "MDA"
@@ -367,31 +367,31 @@ msgstr "nVidia Riva 128"
 
 msgctxt "#30086"
 msgid "AdLib (No DSP)"
-msgstr "AdLib (No DSP)"
+msgstr "AdLib (utan DSP)"
 
 msgctxt "#30087"
 msgid "Soundblaster 1 (DSP v1.05)"
-msgstr "Soundblaster 1 (DSP v1.05)"
+msgstr "Sound Blaster 1 (DSP v1.05)"
 
 msgctxt "#30088"
 msgid "Soundblaster 1.5 (DSP v2.00)"
-msgstr "Soundblaster 1.5 (DSP v2.00)"
+msgstr "Sound Blaster 1.5 (DSP v2.00)"
 
 msgctxt "#30089"
 msgid "Soundblaster 2 (DSP v2.01)"
-msgstr "Soundblaster 2 (DSP v2.01)"
+msgstr "Sound Blaster 2 (DSP v2.01)"
 
 msgctxt "#30090"
 msgid "Soundblaster Pro (DSP v3.00)"
-msgstr "Soundblaster Pro (DSP v3.00)"
+msgstr "Sound Blaster Pro (DSP v3.00)"
 
 msgctxt "#30091"
 msgid "Soundblaster Pro 2 (DSP v3.02 + OPL3)"
-msgstr "Soundblaster Pro 2 (DSP v3.02 + OPL3)"
+msgstr "Sound Blaster Pro 2 (DSP v3.02 + OPL3)"
 
 msgctxt "#30092"
 msgid "Soundblaster 16 (DSP v4.05 + OPL3)"
-msgstr "Soundblaster 16 (DSP v4.05 + OPL3)"
+msgstr "Sound Blaster 16 (DSP v4.05 + OPL3)"
 
 msgctxt "#30093"
 msgid "AdLib Gold"
