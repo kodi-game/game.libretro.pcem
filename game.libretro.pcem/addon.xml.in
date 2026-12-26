@@ -44,7 +44,7 @@
 		<description lang="ga">Is hipearfheisteoir agus aithriseoir IBM PC é PCem (giorrúchán do PC Emulator) atá speisialaithe i rith seanchórais oibriúcháin agus bogearraí.[CR][CR]Forbraíodh é ar dtús mar aithriseoir IBM PC XT, ach déanann sé aithris ar ríomhairí eile atá comhoiriúnach le IBM PC chomh maith.</description>
 		<description lang="it_IT">PCem (abbreviazione di PC Emulator) è un hypervisor ed emulatore IBM PC specializzato nell&apos;esecuzione di vecchi sistemi operativi e software.[CR][CR]Sviluppato originariamente come emulatore IBM PC XT, in seguito ha iniziato a emulare anche altri computer compatibili IBM PC.</description>
 		<description lang="ru_RU">PCem (сокращение от PC Emulator) — это гипервизор и эмулятор IBM PC, специализирующийся на запуске старых операционных систем и программ.[CR][CR]Изначально разработанный как эмулятор IBM PC XT, позже он также стал эмулировать другие IBM PC-совместимые компьютеры.</description>
-		<description lang="sv_SE">PCem (förkortning för PC Emulator) är en hypervisor och IBM PC-emulator som är specialiserad på att köra gamla operativsystem och programvaror.[CR][CR]Den utvecklades ursprungligen som en IBM PC XT-emulator, men emulerar senare även andra IBM PC-kompatibla datorer.</description>
+		<description lang="sv_SE">PCem (förkortning av PC Emulator) är en hypervisor och IBM PC-emulator som är specialiserad på att köra äldre operativsystem och program.[CR][CR]Programmet utvecklades ursprungligen som en IBM PC XT-emulator men emulerar numera även andra IBM PC-kompatibla datorer.</description>
 		<description lang="zh_CN">PCem（PC Emulator 的缩写）是一个管理程序和 IBM PC 模拟器，专门运行旧的操作系统和软件。[CR][CR]最初是作为 IBM PC XT 仿真器开发的，后来它还模拟了其他与 IBM PC 兼容的计算机。</description>
 	</extension>
 </addon>
